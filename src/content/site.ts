@@ -27,6 +27,9 @@ export const site: Site = {
   hours: null,
 };
 
+/** Who built the site, credited in the footer. */
+export const builder = { name: "Infobytes Nepal", url: "https://www.infobytesnepal.com/" };
+
 export const navigation = [
   { href: "/", label: "Home" },
   { href: "/clinics", label: "For clinics" },

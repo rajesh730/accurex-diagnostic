@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { EmailText } from "@/components/ui/email-text";
-import { navigation, site } from "@/content/site";
+import { builder, navigation, site } from "@/content/site";
 import { Brand } from "./brand";
 
 const link = "transition-colors duration-150 hover:text-indigo";
@@ -44,6 +44,17 @@ export function SiteFooter() {
             </p>
           </address>
         </div>
+        <p className="border-t border-line py-6 text-sm text-ink-3">
+          Website by{" "}
+          <a
+            href={builder.url}
+            target="_blank"
+            rel="noopener"
+            className={`${link} font-medium text-ink-2 underline decoration-ink/25 underline-offset-4`}
+          >
+            {builder.name}
+          </a>
+        </p>
       </div>
     </footer>
   );

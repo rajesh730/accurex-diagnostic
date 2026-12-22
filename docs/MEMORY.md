@@ -20,6 +20,7 @@
 | Do not change the header | Owner said it is awesome (22 December 2026). The top of Home is treated the same way. |
 | Light theme only | Matches the white letterhead. |
 | Hero and About pictures are 3D renders | No photos were available. They can be replaced. |
+| Footer credits Infobytes Nepal with a link | Owner's request. The address is infobytesnepal.com, with one "p". |
 | Hosting is Vercel | Owner, 22 December 2026 |
 
 ## Waiting on the owner
