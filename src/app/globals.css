@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+/* Brand tokens. Indigo and copper are sampled from Logo.png. See docs/DESIGN.md. */
+@theme {
+  --color-page: #f3f5f9; /* must match the background baked into src/assets/hero-samples.webp */
+  --color-card: #ffffff;
+  --color-raised: #e9ebf4;
+  --color-ink: #171a33;
+  --color-ink-2: #474b66;
+  --color-ink-3: #62667f;
+  --color-line: rgb(23 26 51 / 0.1);
+  --color-field: #82869f; /* input borders, 3:1 on white */
+  --color-indigo: #30328c;
+  --color-indigo-deep: #262871;
+  --color-copper: #b67631; /* shapes and lines only, too light for small text */
+  --color-copper-ink: #8a561d; /* copper for text */
+  --color-danger: #b3261e;
+
+  --font-sans: var(--font-plex), ui-sans-serif, system-ui, sans-serif;
+
+  --text-display: 3.75rem;
+  --text-display--line-height: 1.05;
+  --text-display--letter-spacing: -0.03em;
+  --text-title: 2.5rem;
+  --text-title--line-height: 1.12;
+  --text-title--letter-spacing: -0.02em;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+    scroll-padding-top: 6rem;
+  }
+  body {
+    background: var(--color-card);
+    color: var(--color-ink);
+  }
+  h1,
+  h2,
+  h3 {
+    font-weight: 500;
+    text-wrap: balance;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-indigo);
+    outline-offset: 3px;
+  }
+  .on-indigo :focus-visible {
+    outline-color: #fff;
+  }
+}
+
+@utility shell {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  @variant md {
+    padding-inline: 2rem;
+  }
+}
